@@ -5,7 +5,7 @@ An animated HTML banner generator for MetLife job offer announcements, featuring
 ![MetLife Banner](https://img.shields.io/badge/MetLife-Banner-00A3E0?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-EULA-blue?style=for-the-badge)
 
-## 📋 Overview
+## **OVERVIEW**
 
 This project creates professional, animated announcement banners for MetLife job offers and internships. The banner features MetLife's brand colors, interactive particle effects, and smooth animations that can be viewed in a browser or exported as a high-quality GIF.
 
@@ -13,7 +13,7 @@ This project creates professional, animated announcement banners for MetLife job
 **Development Period:** January 10-15, 2026  
 **Dimensions:** 1200x628px (optimized for LinkedIn/social media)
 
-## ✨ Features
+## **FEATURES**
 
 - **Interactive Particle System** - Dynamic particle network that responds to mouse movement
 - **Smooth Animations** - Sliding geometric shapes with MetLife's signature blue and green colors
@@ -22,27 +22,27 @@ This project creates professional, animated announcement banners for MetLife job
 - **Ready for Deployment** - Pre-configured for Vercel deployment
 - **Brand Accurate** - Uses MetLife's official branding and colors
 
-## 🛠️ Technologies Used
+## **TECHNOLOGIES UTILIZED**
 
-### Frontend
+### **FRONTEND**
 - **HTML5** - Structure and layout
 - **CSS3** - Animations and styling
 - **JavaScript (ES6+)** - Particle system and canvas rendering
 - **IBM Plex Sans** - Google Fonts (MetLife's brand font)
 
-### Backend/Tools
+### **BACKEND/TOOLS**
 - **Python 3** - GIF generation script
 - **Playwright** - Headless browser automation for screenshot capture
 - **Pillow (PIL)** - Image processing and GIF creation
 - **Vercel** - Deployment platform
 
-## 📦 Installation
+## **INSTALLATION**
 
-### Prerequisites
+### **PREREQUISITES**
 - Python 3.8 or higher
 - Node.js (optional, for local development server)
 
-### Setup
+### **SETUP**
 
 1. **Clone the repository**
    ```bash
@@ -60,7 +60,7 @@ This project creates professional, animated announcement banners for MetLife job
    playwright install chromium
    ```
 
-## 🚀 Usage
+## **USAGE**
 
 ### View the Banner Locally
 
@@ -73,7 +73,7 @@ python -m http.server 8000
 # Then navigate to http://localhost:8000/metlife_animated.html
 ```
 
-### Customize the Banner
+### **Customize Banner**
 
 Edit [`metlife_animated.html`](metlife_animated.html) to update:
 
@@ -86,7 +86,7 @@ Edit [`metlife_animated.html`](metlife_animated.html) to update:
 <div class="hashtag">#METxGlobalTechnologyProgram</div> <!-- Hashtag -->
 ```
 
-### Generate GIF
+### **Generate GIF**
 
 Run the Python script to create an animated GIF:
 
@@ -100,7 +100,7 @@ python gif-conversion.py
 - `frame_delay_ms` - GIF playback speed (default: 32)
 - `output_file` - Output filename
 
-## 🎨 Customization
+## **Customization**
 
 ### Colors
 
@@ -135,7 +135,7 @@ animation: slideIn 7.45s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
 animation: slideIn 7.45s 2.45s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
 ```
 
-## 🌐 Deployment
+## 🌐 **DEPLOYMENT**
 
 ### Deploy to Vercel
 
@@ -178,7 +178,7 @@ The banner displays:
 - **Animated Background** with sliding blue and green shapes
 - **Interactive Particles** that respond to mouse movement
 
-## 🔧 Troubleshooting
+## 🔧 **TROUBLESHOOTING**
 
 ### GIF Generation Issues
 
