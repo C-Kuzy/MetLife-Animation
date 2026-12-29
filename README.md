@@ -1,6 +1,6 @@
 # MetLife Animation Post Display (LinkedIn)
 
-An animated HTML banner generator for MetLife job offer announcements, featuring interactive particle effects and automated GIF conversion.
+An animated HTML banner generator for MetLife offer announcements, featuring interactive particle effects and automated GIF conversion.
 
 ![MetLife Banner](https://img.shields.io/badge/MetLife-Banner-00A3E0?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-EULA-blue?style=for-the-badge)
@@ -11,7 +11,7 @@ This project creates professional, animated announcement banners for MetLife job
 
 **Creator:** Connor Kouznetsov (C-Kuzy)  
 **Development Period:** January 10-15, 2026  
-**Dimensions:** 1200x628px (optimized for LinkedIn/social media)
+**Dimensions:** 1200x628px (optimized for LinkedIn & Socials
 
 ## **FEATURES**
 
