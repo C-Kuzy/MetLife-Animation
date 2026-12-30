@@ -39,7 +39,7 @@ This project creates professional, animated announcement banners for MetLife job
 ## **INSTALLATION**
 
 ### **PREREQUISITES**
-- Python 3.8 or higher
+- Python 3.8 +
 - Node.js (optional, for local development server)
 
 ### **SETUP**
